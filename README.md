@@ -1,3 +1,4 @@
+Il faut une connexion Internet au démarrage de config-service(Git).
 
 # Eureka
 GET http://localhost:8761
